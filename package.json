@@ -1,0 +1,16 @@
+{
+  "name": "bounty-hunter",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "start": "node src/main.js",
+    "dev": "node --watch src/main.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0",
+    "node-cron": "^3.0.3",
+    "nodemailer": "^6.9.8",
+    "node-fetch": "^3.3.2",
+    "dotenv": "^16.4.1"
+  }
+}
